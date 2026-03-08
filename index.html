@@ -243,6 +243,14 @@
       -webkit-font-smoothing: antialiased;
     }
   </style>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      corePlugins: {
+        preflight: false,
+      }
+    }
+  </script>
 </head>
 
 <body>
@@ -373,10 +381,240 @@
               </div>
             </div>
           </div>
-          <div class="header-image-wrapper">
-            <div class="hero-image-overlay"></div>
-            <img data-w-id="3561d8df-5151-7e32-e083-b156f9abd845" loading="lazy" alt=""
-              src="/hero_image_liflo_1772765083169.png" class="header-image" />
+          <div class="header-image-wrapper" style="display: flex; align-items: center; justify-content: center;">
+            <div class="relative h-[560px] w-full overflow-hidden"
+              style="font-family: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;">
+              <!-- Background grid -->
+              <div class="absolute inset-0 opacity-[0.08]"
+                style="background-image: linear-gradient(rgba(21,93,252,0.22) 1px, transparent 1px), linear-gradient(90deg, rgba(21,93,252,0.22) 1px, transparent 1px); background-size: 44px 44px;">
+              </div>
+
+              <!-- Ambient glow blobs -->
+              <div class="absolute inset-0">
+                <div
+                  class="absolute left-[18%] top-[18%] h-72 w-72 rounded-full bg-[#155DFC]/12 blur-3xl animate-[glow_7s_ease-in-out_infinite]">
+                </div>
+                <div
+                  class="absolute bottom-[12%] right-[14%] h-80 w-80 rounded-full bg-[#155DFC]/10 blur-3xl animate-[glow_9s_ease-in-out_infinite]">
+                </div>
+              </div>
+
+              <!-- Main glass container -->
+              <div class="absolute inset-x-10 top-8 h-[480px] border bg-white/[0.03] shadow-2xl backdrop-blur-2xl"
+                style="border-color: rgba(255,255,255,0.08); border-radius: 36px;"></div>
+
+              <!-- Rings -->
+              <div
+                class="absolute left-1/2 top-1/2 h-[380px] w-[380px] -translate-x-1/2 -translate-y-1/2 rounded-full border border-[#155DFC]/10 animate-[spinSlow_30s_linear_infinite]">
+              </div>
+
+              <div
+                class="absolute left-1/2 top-1/2 h-[320px] w-[320px] -translate-x-1/2 -translate-y-1/2 rounded-full border backdrop-blur-xl animate-[pulseRing_6s_ease-in-out_infinite]"
+                style="border-color: rgba(21,93,252,0.16); background: rgba(21,93,252,0.05);"></div>
+
+              <div
+                class="absolute left-1/2 top-1/2 h-40 w-40 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#155DFC]/12 blur-3xl animate-[heartbeatGlow_3.2s_ease-in-out_infinite]">
+              </div>
+
+              <!-- Connectors + ECG -->
+              <svg class="absolute inset-0 h-full w-full" viewBox="0 0 800 560" fill="none">
+                <path d="M140 155 C240 190, 290 230, 400 280" stroke="rgba(21,93,252,0.26)" stroke-width="1.5"
+                  stroke-dasharray="6 8" class="animate-[dashFlow_10s_linear_infinite]"></path>
+                <path d="M165 390 C245 360, 300 330, 400 280" stroke="rgba(21,93,252,0.26)" stroke-width="1.5"
+                  stroke-dasharray="6 8" class="animate-[dashFlow_8s_linear_infinite]"></path>
+                <path d="M650 170 C560 200, 500 235, 400 280" stroke="rgba(21,93,252,0.26)" stroke-width="1.5"
+                  stroke-dasharray="6 8" class="animate-[dashFlow_9s_linear_infinite]"></path>
+                <path d="M630 400 C540 360, 495 325, 400 280" stroke="rgba(21,93,252,0.26)" stroke-width="1.5"
+                  stroke-dasharray="6 8" class="animate-[dashFlow_11s_linear_infinite]"></path>
+
+                <path d="M290 280 H510" stroke="rgba(21,93,252,0.45)" stroke-width="2" stroke-linecap="round"></path>
+                <path
+                  d="M320 280 C332 280, 334 242, 346 242 C358 242, 362 318, 376 318 C388 318, 392 250, 404 250 C416 250, 422 300, 434 300 C446 300, 452 280, 466 280 C480 280, 484 280, 500 280"
+                  stroke="rgba(96,165,250,0.95)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"
+                  class="animate-[ekgPulse_2.4s_ease-in-out_infinite]"></path>
+              </svg>
+
+              <!-- Central card -->
+              <div
+                class="absolute left-1/2 top-1/2 z-20 w-[260px] -translate-x-1/2 -translate-y-1/2 border bg-[#0D0E11]/95 p-5 shadow-2xl backdrop-blur-xl animate-[cardBreath_6s_ease-in-out_infinite]"
+                style="border-color: rgba(255,255,255,0.08); border-radius: 28px;">
+                <div class="flex items-center justify-between">
+                  <div>
+                    <div class="text-xs uppercase tracking-[0.22em] text-[#E2E8F0]/45">LIFLO Co-pilot</div>
+                    <div class="mt-2 text-lg font-semibold text-[#E2E8F0]">Cardiology Decision Layer</div>
+                  </div>
+
+                  <div class="flex h-12 w-12 items-center justify-center border text-xl text-[#E2E8F0]"
+                    style="border-color: rgba(255,255,255,0.08); background: rgba(21,93,252,0.10); border-radius: 18px;">
+                    ♥
+                  </div>
+                </div>
+
+                <div class="mt-5 space-y-3">
+                  <div class="p-3" style="background: rgba(255,255,255,0.04); border-radius: 18px;">
+                    <div class="text-xs text-[#E2E8F0]/45">Primary insight</div>
+                    <div class="mt-1 text-sm text-[#E2E8F0]/85">Consolidated follow-up view for coronary patient.</div>
+                  </div>
+
+                  <div class="grid grid-cols-2 gap-3">
+                    <div class="p-3" style="background: rgba(21,93,252,0.10); border-radius: 18px;">
+                      <div class="text-xs text-[#E2E8F0]/55">Risk</div>
+                      <div class="mt-1 text-sm font-semibold text-[#E2E8F0]">Moderate</div>
+                    </div>
+
+                    <div class="p-3" style="background: rgba(21,93,252,0.10); border-radius: 18px;">
+                      <div class="text-xs text-[#E2E8F0]/55">Checklist</div>
+                      <div class="mt-1 text-sm font-semibold text-[#E2E8F0]">Aligned</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Orbit cards -->
+              <div
+                class="absolute z-10 w-48 border p-4 shadow-xl backdrop-blur-xl animate-[float_7s_ease-in-out_infinite] transition duration-300 hover:scale-[1.03]"
+                style="top: 12%; left: 10%; animation-delay: 0s; border-color: rgba(255,255,255,0.08); background: rgba(13,14,17,0.86); border-radius: 24px;">
+                <div class="text-[11px] uppercase tracking-[0.18em] text-[#E2E8F0]/38">Data stream</div>
+                <div class="mt-2 text-sm font-semibold text-[#E2E8F0]/92">ECG Analysis</div>
+                <div class="mt-3 text-lg font-semibold text-[#155DFC]">Rhythm detected</div>
+              </div>
+
+              <div
+                class="absolute z-10 w-48 border p-4 shadow-xl backdrop-blur-xl animate-[float_7s_ease-in-out_infinite] transition duration-300 hover:scale-[1.03]"
+                style="top: 62%; left: 8%; animation-delay: 0.35s; border-color: rgba(255,255,255,0.08); background: rgba(13,14,17,0.86); border-radius: 24px;">
+                <div class="text-[11px] uppercase tracking-[0.18em] text-[#E2E8F0]/38">Data stream</div>
+                <div class="mt-2 text-sm font-semibold text-[#E2E8F0]/92">Echo Summary</div>
+                <div class="mt-3 text-lg font-semibold text-[#155DFC]">LVEF 55%</div>
+              </div>
+
+              <div
+                class="absolute z-10 w-48 border p-4 shadow-xl backdrop-blur-xl animate-[float_7s_ease-in-out_infinite] transition duration-300 hover:scale-[1.03]"
+                style="top: 16%; left: 72%; animation-delay: 0.5s; border-color: rgba(255,255,255,0.08); background: rgba(13,14,17,0.86); border-radius: 24px;">
+                <div class="text-[11px] uppercase tracking-[0.18em] text-[#E2E8F0]/38">Data stream</div>
+                <div class="mt-2 text-sm font-semibold text-[#E2E8F0]/92">Biology</div>
+                <div class="mt-3 text-lg font-semibold text-[#155DFC]">Troponin stable</div>
+              </div>
+
+              <div
+                class="absolute z-10 w-48 border p-4 shadow-xl backdrop-blur-xl animate-[float_7s_ease-in-out_infinite] transition duration-300 hover:scale-[1.03]"
+                style="top: 66%; left: 68%; animation-delay: 0.75s; border-color: rgba(255,255,255,0.08); background: rgba(13,14,17,0.86); border-radius: 24px;">
+                <div class="text-[11px] uppercase tracking-[0.18em] text-[#E2E8F0]/38">Data stream</div>
+                <div class="mt-2 text-sm font-semibold text-[#E2E8F0]/92">Risk Signals</div>
+                <div class="mt-3 text-lg font-semibold text-[#155DFC]">2 priorities</div>
+              </div>
+
+              <style>
+                @import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+                @keyframes float {
+
+                  0%,
+                  100% {
+                    transform: translateY(0px);
+                  }
+
+                  50% {
+                    transform: translateY(-14px);
+                  }
+                }
+
+                @keyframes glow {
+
+                  0%,
+                  100% {
+                    transform: scale(1);
+                    opacity: 0.6;
+                  }
+
+                  50% {
+                    transform: scale(1.08);
+                    opacity: 1;
+                  }
+                }
+
+                @keyframes heartbeatGlow {
+
+                  0%,
+                  100% {
+                    transform: translate(-50%, -50%) scale(1);
+                    opacity: 0.45;
+                  }
+
+                  20% {
+                    transform: translate(-50%, -50%) scale(1.08);
+                    opacity: 0.8;
+                  }
+
+                  40% {
+                    transform: translate(-50%, -50%) scale(0.98);
+                    opacity: 0.5;
+                  }
+
+                  60% {
+                    transform: translate(-50%, -50%) scale(1.06);
+                    opacity: 0.75;
+                  }
+                }
+
+                @keyframes pulseRing {
+
+                  0%,
+                  100% {
+                    transform: translate(-50%, -50%) scale(1);
+                  }
+
+                  50% {
+                    transform: translate(-50%, -50%) scale(1.04);
+                  }
+                }
+
+                @keyframes spinSlow {
+                  from {
+                    transform: translate(-50%, -50%) rotate(0deg);
+                  }
+
+                  to {
+                    transform: translate(-50%, -50%) rotate(360deg);
+                  }
+                }
+
+                @keyframes dashFlow {
+                  from {
+                    stroke-dashoffset: 120;
+                  }
+
+                  to {
+                    stroke-dashoffset: 0;
+                  }
+                }
+
+                @keyframes ekgPulse {
+
+                  0%,
+                  100% {
+                    opacity: 0.9;
+                    filter: drop-shadow(0 0 0px rgba(21, 93, 252, 0));
+                  }
+
+                  50% {
+                    opacity: 1;
+                    filter: drop-shadow(0 0 10px rgba(21, 93, 252, 0.45));
+                  }
+                }
+
+                @keyframes cardBreath {
+
+                  0%,
+                  100% {
+                    transform: translate(-50%, -50%) scale(1);
+                  }
+
+                  50% {
+                    transform: translate(-50%, -50%) scale(1.015);
+                  }
+                }
+              </style>
+            </div>
           </div>
         </div>
       </div>
